@@ -6,7 +6,7 @@ import java.util.List;
 import java.util.Map;
 
 import net.fabricmc.api.ModInitializer;
-import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
+import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
@@ -46,7 +46,7 @@ public class FlowerCrops implements ModInitializer {
                             .randomTicks()
                             .instabreak()
                             .sound(BlockSoundSets.CROP)
-                            .pushReaction(PushReaction.DESTROY),
+                            .pushReaction(PushReaction.POPPED),
                     () -> SEEDS.get(flower)));
             BlockItem seeds = Registry.register(BuiltInRegistries.ITEM, seedKey,
                     new BlockItem(crop, new Item.Properties().setId(seedKey).useItemDescriptionPrefix()));
@@ -54,7 +54,7 @@ public class FlowerCrops implements ModInitializer {
             SEEDS.put(flower, seeds);
             seedItems.add(seeds);
         }
-        ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.NATURAL_BLOCKS).register(entries -> seedItems.forEach(entries::accept));
+        CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.NATURAL_BLOCKS).register(output -> seedItems.forEach(output::accept));
         FlowerCropsSelfTest.register();
     }
 }
