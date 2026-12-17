@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "flower_seeds",
+  "ingredients": [
+    "minecraft:golden_dandelion",
+    "minecraft:wheat_seeds"
+  ],
+  "result": {
+    "id": "flowercrops:golden_dandelion_seeds",
+    "count": 2
+  }
+}

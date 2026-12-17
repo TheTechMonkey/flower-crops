@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "flower_seeds",
+  "ingredients": [
+    "minecraft:lily_of_the_valley",
+    "minecraft:wheat_seeds"
+  ],
+  "result": {
+    "id": "flowercrops:lily_of_the_valley_seeds",
+    "count": 2
+  }
+}

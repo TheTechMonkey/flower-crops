@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "flower_seeds",
+  "ingredients": [
+    "minecraft:open_eyeblossom",
+    "minecraft:wheat_seeds"
+  ],
+  "result": {
+    "id": "flowercrops:open_eyeblossom_seeds",
+    "count": 2
+  }
+}

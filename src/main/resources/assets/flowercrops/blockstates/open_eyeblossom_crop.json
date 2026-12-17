@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "age=0": {
+      "model": "flowercrops:block/sprout_stage0"
+    },
+    "age=1": {
+      "model": "flowercrops:block/sprout_stage1"
+    },
+    "age=2": {
+      "model": "flowercrops:block/sprout_stage2"
+    },
+    "age=3": {
+      "model": "flowercrops:block/sprout_stage3"
+    },
+    "age=4": {
+      "model": "flowercrops:block/open_eyeblossom_crop_stage4"
+    },
+    "age=5": {
+      "model": "flowercrops:block/open_eyeblossom_crop_stage5"
+    },
+    "age=6": {
+      "model": "flowercrops:block/open_eyeblossom_crop_stage6"
+    },
+    "age=7": {
+      "model": "flowercrops:block/open_eyeblossom_crop_stage7"
+    }
+  }
+}

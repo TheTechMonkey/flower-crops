@@ -1,0 +1,6 @@
+{
+  "parent": "flowercrops:block/flower_stage6",
+  "textures": {
+    "flower": "minecraft:block/red_tulip"
+  }
+}

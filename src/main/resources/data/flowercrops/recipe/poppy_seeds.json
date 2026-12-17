@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "flower_seeds",
+  "ingredients": [
+    "minecraft:poppy",
+    "minecraft:wheat_seeds"
+  ],
+  "result": {
+    "id": "flowercrops:poppy_seeds",
+    "count": 2
+  }
+}

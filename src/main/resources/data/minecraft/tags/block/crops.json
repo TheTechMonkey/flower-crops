@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "flowercrops:dandelion_crop",
+    "flowercrops:golden_dandelion_crop",
+    "flowercrops:poppy_crop",
+    "flowercrops:blue_orchid_crop",
+    "flowercrops:allium_crop",
+    "flowercrops:azure_bluet_crop",
+    "flowercrops:red_tulip_crop",
+    "flowercrops:orange_tulip_crop",
+    "flowercrops:white_tulip_crop",
+    "flowercrops:pink_tulip_crop",
+    "flowercrops:oxeye_daisy_crop",
+    "flowercrops:cornflower_crop",
+    "flowercrops:lily_of_the_valley_crop",
+    "flowercrops:wither_rose_crop",
+    "flowercrops:open_eyeblossom_crop",
+    "flowercrops:closed_eyeblossom_crop"
+  ]
+}

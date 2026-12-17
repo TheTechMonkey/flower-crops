@@ -1,0 +1,6 @@
+{
+  "parent": "flowercrops:block/flower_stage6",
+  "textures": {
+    "flower": "minecraft:block/oxeye_daisy"
+  }
+}

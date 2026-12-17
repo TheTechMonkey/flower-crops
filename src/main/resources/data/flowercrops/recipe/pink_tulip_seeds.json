@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "flower_seeds",
+  "ingredients": [
+    "minecraft:pink_tulip",
+    "minecraft:wheat_seeds"
+  ],
+  "result": {
+    "id": "flowercrops:pink_tulip_seeds",
+    "count": 2
+  }
+}

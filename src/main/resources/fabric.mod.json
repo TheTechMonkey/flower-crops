@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "flowercrops",
+  "version": "${version}",
+
+  "name": "Flower Crops",
+  "description": "Grow flowers like crops. Craft a flower with wheat seeds into 2 flower seeds, plant them on farmland, and harvest 1-3 flowers and seeds when grown.",
+  "authors": ["TheTechMonkey"],
+  "contact": {
+    "sources": "https://github.com/TheTechMonkey/flower-crops"
+  },
+
+  "license": "MIT",
+  "environment": "*",
+
+  "entrypoints": {
+    "main": [
+      "com.techmonkey.flowercrops.FlowerCrops"
+    ]
+  },
+
+  "depends": {
+    "minecraft": "~26.4",
+    "fabricloader": ">=0.19.5",
+    "fabric-api": ">=0.169.3"
+  }
+}
