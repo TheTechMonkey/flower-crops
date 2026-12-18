@@ -1,0 +1,6 @@
+{
+  "parent": "flowercrops:block/flower_stage5",
+  "textures": {
+    "flower": "minecraft:block/rose_bush_bottom"
+  }
+}

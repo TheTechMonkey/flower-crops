@@ -1,0 +1,9 @@
+{
+  "parent": "flowercrops:block/sunflower_stage7",
+  "textures": {
+    "bottom": "minecraft:block/sunflower_bottom",
+    "top": "minecraft:block/sunflower_top",
+    "front": "minecraft:block/sunflower_front",
+    "back": "minecraft:block/sunflower_back"
+  }
+}

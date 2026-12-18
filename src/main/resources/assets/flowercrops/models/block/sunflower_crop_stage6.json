@@ -1,0 +1,6 @@
+{
+  "parent": "flowercrops:block/flower_stage7",
+  "textures": {
+    "flower": "minecraft:block/sunflower_bottom"
+  }
+}

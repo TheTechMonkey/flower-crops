@@ -1,0 +1,6 @@
+{
+  "parent": "flowercrops:block/flowerbed_stage5",
+  "textures": {
+    "bed": "minecraft:block/wildflowers"
+  }
+}

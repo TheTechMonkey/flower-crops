@@ -1,0 +1,40 @@
+{
+  "ambientocclusion": false,
+  "textures": {
+    "particle": "#bed"
+  },
+  "elements": [
+    {
+      "from": [
+        4,
+        0,
+        4
+      ],
+      "to": [
+        12,
+        0,
+        12
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            4,
+            4,
+            12,
+            12
+          ],
+          "texture": "#bed"
+        },
+        "down": {
+          "uv": [
+            4,
+            12,
+            12,
+            4
+          ],
+          "texture": "#bed"
+        }
+      }
+    }
+  ]
+}

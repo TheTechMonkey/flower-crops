@@ -30,5 +30,19 @@
   "block.flowercrops.open_eyeblossom_crop": "Open Eyeblossom Crop",
   "item.flowercrops.open_eyeblossom_seeds": "Open Eyeblossom Seeds",
   "block.flowercrops.closed_eyeblossom_crop": "Closed Eyeblossom Crop",
-  "item.flowercrops.closed_eyeblossom_seeds": "Closed Eyeblossom Seeds"
+  "item.flowercrops.closed_eyeblossom_seeds": "Closed Eyeblossom Seeds",
+  "block.flowercrops.sunflower_crop": "Sunflower Crop",
+  "item.flowercrops.sunflower_seeds": "Sunflower Seeds",
+  "block.flowercrops.lilac_crop": "Lilac Crop",
+  "item.flowercrops.lilac_seeds": "Lilac Seeds",
+  "block.flowercrops.rose_bush_crop": "Rose Bush Crop",
+  "item.flowercrops.rose_bush_seeds": "Rose Bush Seeds",
+  "block.flowercrops.peony_crop": "Peony Crop",
+  "item.flowercrops.peony_seeds": "Peony Seeds",
+  "block.flowercrops.pink_petals_crop": "Pink Petals Crop",
+  "item.flowercrops.pink_petals_seeds": "Pink Petals Seeds",
+  "block.flowercrops.wildflowers_crop": "Wildflowers Crop",
+  "item.flowercrops.wildflowers_seeds": "Wildflowers Seeds",
+  "block.flowercrops.cactus_flower_crop": "Cactus Flower Crop",
+  "item.flowercrops.cactus_flower_seeds": "Cactus Flower Seeds"
 }

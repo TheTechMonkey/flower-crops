@@ -16,6 +16,13 @@
     "flowercrops:lily_of_the_valley_crop",
     "flowercrops:wither_rose_crop",
     "flowercrops:open_eyeblossom_crop",
-    "flowercrops:closed_eyeblossom_crop"
+    "flowercrops:closed_eyeblossom_crop",
+    "flowercrops:sunflower_crop",
+    "flowercrops:lilac_crop",
+    "flowercrops:rose_bush_crop",
+    "flowercrops:peony_crop",
+    "flowercrops:pink_petals_crop",
+    "flowercrops:wildflowers_crop",
+    "flowercrops:cactus_flower_crop"
   ]
 }

@@ -1,0 +1,7 @@
+{
+  "parent": "flowercrops:block/tall_flower_stage7",
+  "textures": {
+    "bottom": "minecraft:block/rose_bush_bottom",
+    "top": "minecraft:block/rose_bush_top"
+  }
+}
